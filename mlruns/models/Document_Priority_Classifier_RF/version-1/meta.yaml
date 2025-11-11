@@ -1,0 +1,15 @@
+creation_timestamp: 1762840960697
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1762840960697
+model_id: m-7c191a8a728b4a018a4fdc7b5375c06b
+name: Document_Priority_Classifier_RF
+run_id: a9f16e9103d7466e9ad2f80894035632
+run_link: null
+source: models:/m-7c191a8a728b4a018a4fdc7b5375c06b
+status: READY
+status_message: null
+storage_location: file:///C:/Users/Gera/Desktop/ML%20Snowpark/mlruns/165183495086167666/models/m-7c191a8a728b4a018a4fdc7b5375c06b/artifacts
+user_id: null
+version: 1

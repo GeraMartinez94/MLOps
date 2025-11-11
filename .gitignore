@@ -1,0 +1,13 @@
+# .gitignore
+# Ambientes virtuales y dependencias
+__pycache__/
+venv/
+.env
+
+# Archivos de logs y datos
+*.log
+data/processed/
+
+# Credenciales y archivos sensibles
+config/*.toml
+.snowflake

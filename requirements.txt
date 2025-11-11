@@ -1,0 +1,8 @@
+# requirements.txt
+# Core de MLOps
+mlflow
+# Core de ML
+pandas
+scikit-learn
+# Si quieres usar Snowpark solo para la conexión/carga de datos (opcional)
+# snowflake-snowpark-python

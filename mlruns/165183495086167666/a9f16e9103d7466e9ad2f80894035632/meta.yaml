@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Gera/Desktop/ML%20Snowpark/mlruns/165183495086167666/a9f16e9103d7466e9ad2f80894035632/artifacts
+end_time: 1762840960817
+entry_point_name: ''
+experiment_id: '165183495086167666'
+lifecycle_stage: active
+run_id: a9f16e9103d7466e9ad2f80894035632
+run_name: RandomForest_Run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762840945671
+status: 3
+tags: []
+user_id: Gera
